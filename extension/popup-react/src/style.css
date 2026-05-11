@@ -1,0 +1,213 @@
+:root {
+  color: #172033;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f7fb;
+  margin: 0;
+  min-width: 380px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  background: #246bfe;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 40px;
+  padding: 0 14px;
+}
+
+button:hover {
+  filter: brightness(0.96);
+}
+
+input {
+  background: #fff;
+  border: 1px solid #d9e0ed;
+  border-radius: 8px;
+  color: #172033;
+  min-height: 40px;
+  padding: 0 12px;
+  width: 100%;
+}
+
+label {
+  color: #5a6578;
+  display: grid;
+  font-size: 12px;
+  font-weight: 700;
+  gap: 6px;
+}
+
+.shell {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  width: 380px;
+}
+
+.auth {
+  min-height: 430px;
+  place-content: center;
+}
+
+.auth form {
+  display: grid;
+  gap: 12px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 26px;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+p {
+  color: #5a6578;
+  line-height: 1.5;
+}
+
+.topbar,
+.panel-head,
+.site-row,
+.row {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.eyebrow {
+  color: #68758a;
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.ghost,
+.link {
+  background: transparent;
+  color: #246bfe;
+  min-height: 32px;
+  padding: 0;
+}
+
+.small {
+  min-height: 32px;
+}
+
+.metrics {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.metrics article,
+.panel {
+  background: #fff;
+  border: 1px solid #e1e6f0;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(23, 32, 51, 0.05);
+}
+
+.metrics article {
+  display: grid;
+  gap: 5px;
+  min-height: 72px;
+  padding: 12px;
+}
+
+.metrics span,
+.site-row span,
+.muted {
+  color: #68758a;
+  font-size: 12px;
+}
+
+.metrics strong {
+  font-size: 18px;
+}
+
+.panel {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.row input {
+  flex: 1;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chips button {
+  background: #fff0f0;
+  color: #b42d2d;
+  font-size: 12px;
+  min-height: 30px;
+  padding: 0 10px;
+}
+
+.chips.positive button {
+  background: #eef8f1;
+  color: #1d7440;
+}
+
+.site-list {
+  display: grid;
+  gap: 8px;
+}
+
+.site-row {
+  border-top: 1px solid #eef2f7;
+  padding-top: 8px;
+}
+
+.error {
+  background: #fff0f0;
+  border: 1px solid #ffd4d4;
+  border-radius: 8px;
+  color: #b42d2d;
+  font-size: 13px;
+  padding: 10px;
+}
+
+.toast {
+  background: #172033;
+  border-radius: 8px;
+  bottom: 14px;
+  color: #fff;
+  left: 18px;
+  padding: 10px 12px;
+  position: fixed;
+  right: 18px;
+  text-align: center;
+}
